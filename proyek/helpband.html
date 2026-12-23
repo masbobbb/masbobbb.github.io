@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HelpBand | Daffa Jiyadi Santoso</title>
+  <meta name="description" content="HelpBand: gelang pintar berbasis ESP32-S3 yang mengenali gestur permintaan bantuan dengan model Random Forest di mikrokontroler. Best Project 2026, IoT dan Machine Learning.">
+  <!-- Halaman ini ada di folder proyek/, jadi alamat file lain diawali "../" (naik satu folder) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
+
+<div class="pita kecil">
+  <header class="atas">
+    <div class="bungkus">
+      <a class="nama-kecil" href="../index.html">Daffa Jiyadi Santoso</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="../index.html#proyek" aria-current="page">Proyek</a></li>
+          <li><a href="../index.html#pengalaman">Pengalaman</a></li>
+          <li><a href="../index.html#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="bungkus">
+    <h1>HelpBand</h1>
+    <p class="pengantar">Gelang pintar tanpa layar yang mengenali gestur permintaan bantuan, lalu mengirim peringatan ke dashboard pendamping.</p>
+    <dl class="fakta-baris">
+      <div><dt>Mata kuliah</dt><dd>IoT dan Machine Learning</dd></div>
+      <div><dt>Periode</dt><dd>Okt–Des 2026</dd></div>
+      <div><dt>Jenis</dt><dd>Proyek tim, 14 anggota</dd></div>
+      <div><dt>Penghargaan</dt><dd>Best Project 2026</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main id="isi">
+  <div class="bungkus naik">
+    <figure class="foto-besar">
+      <a href="../img/helpband-poster.webp">
+        <img src="../img/helpband-poster.webp" width="2000" height="1414"
+             alt="Poster HelpBand: latar belakang, tujuan, tahapan pengembangan, fitur utama, hasil pengujian F1-Score 0,9297, dan foto gelang di pergelangan tangan.">
+      </a>
+      <figcaption class="keterangan">Poster proyek. Klik untuk memperbesar.</figcaption>
+    </figure>
+  </div>
+
+  <article class="artikel">
+    <div class="bungkus">
+
+      <h2>Masalah yang dijawab</h2>
+      <p>Orang yang terjatuh, panik, atau tidak bisa bicara sering tidak sempat meraih ponsel atau menekan tombol darurat. Lansia dan kelompok rentan paling terdampak.</p>
+      <p>HelpBand mengubah satu gerakan menjadi sinyal darurat: <em>Triple Wrist Twist</em>, yaitu memutar pergelangan tangan bolak-balik tiga kali dalam sekitar dua detik. Gelang mengenali gerakan itu sendiri di mikrokontrolernya, jadi tidak perlu sambungan internet untuk mengambil keputusan.</p>
+
+      <h2>Cara kerja</h2>
+      <div class="diagram">
+        <svg viewBox="0 0 760 260" role="img" aria-labelledby="judul-diagram">
+          <title id="judul-diagram">Diagram blok HelpBand: sensor GY-87 ke ESP32-S3, sensor MAX30102 sebagai verifikasi, keluaran ke buzzer dan motor getar serta Firebase, lalu dashboard caregiver.</title>
+          <defs><marker id="kepala" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4f8f"/></marker></defs>
+          <rect class="kotak" x="20" y="30" width="150" height="50"/>
+          <text x="95" y="52" text-anchor="middle">GY-87</text><text x="95" y="70" text-anchor="middle">gerak, 50 Hz</text>
+
+          <rect class="utama" x="250" y="20" width="190" height="80"/>
+          <text x="345" y="48" text-anchor="middle">ESP32-S3 SuperMini</text>
+          <text x="345" y="68" text-anchor="middle">38 fitur + Random Forest</text>
+          <text x="345" y="86" text-anchor="middle">klasifikasi di perangkat</text>
+
+          <rect class="kotak" x="250" y="170" width="190" height="56"/>
+          <text x="345" y="194" text-anchor="middle">MAX30102</text><text x="345" y="212" text-anchor="middle">verifikasi detak jantung</text>
+
+          <rect class="kotak" x="570" y="20" width="170" height="56"/>
+          <text x="655" y="44" text-anchor="middle">Buzzer + motor getar</text><text x="655" y="62" text-anchor="middle">respons lokal</text>
+
+          <rect class="kotak" x="570" y="112" width="170" height="50"/>
+          <text x="655" y="134" text-anchor="middle">Firebase</text><text x="655" y="152" text-anchor="middle">Realtime Database</text>
+
+          <rect class="kotak" x="570" y="198" width="170" height="44"/>
+          <text x="655" y="225" text-anchor="middle">Dashboard caregiver</text>
+
+          <path class="panah" d="M170 55H248" marker-end="url(#kepala)"/>
+          <path class="panah" d="M345 168V102" marker-end="url(#kepala)"/>
+          <path class="panah" d="M440 48H568" marker-end="url(#kepala)"/>
+          <path class="panah" d="M440 82H505V137H568" marker-end="url(#kepala)"/>
+          <path class="panah" d="M655 162V196" marker-end="url(#kepala)"/>
+        </svg>
+      </div>
+      <ol>
+        <li>GY-87 membaca gerakan pergelangan tangan 50 kali per detik. ESP32-S3 memotongnya menjadi jendela data dan menghitung 38 fitur.</li>
+        <li>Model Random Forest yang berjalan di ESP32-S3 menentukan apakah jendela itu gestur SOS atau salah satu dari delapan aktivitas harian.</li>
+        <li>MAX30102 membaca detak jantung sebagai verifikasi tambahan, dengan <em>inertial gating</em> supaya gerakan tangan tidak mengganggu pembacaan.</li>
+        <li>Jika SOS terkonfirmasi, buzzer dan motor getar memberi respons di gelang, dan peringatan dikirim ke Firebase Realtime Database.</li>
+        <li>Dashboard web untuk pendamping (caregiver) menampilkan peringatan SOS dan status perangkat ONLINE atau OFFLINE.</li>
+      </ol>
+
+      <h2>Perangkat keras</h2>
+      <dl class="data">
+        <dt>Pengendali</dt><dd>ESP32-S3 SuperMini</dd>
+        <dt>Sensor</dt><dd>GY-87 (gerak), MAX30102 (detak jantung), TTP223 (sentuh)</dd>
+        <dt>Keluaran</dt><dd>Buzzer dan motor getar</dd>
+        <dt>Bentuk</dt><dd>Casing gelang tanpa layar, dirancang untuk dipakai di pergelangan tangan</dd>
+      </dl>
+
+      <h2>Data dan model</h2>
+      <dl class="data">
+        <dt>Data</dt><dd>312 berkas rekaman dari 11 subjek: satu kelas darurat dan delapan kelas aktivitas normal, direkam 50 Hz</dd>
+        <dt>Pengolahan</dt><dd>2.826 jendela data, 38 fitur domain waktu</dd>
+        <dt>Validasi</dt><dd>GroupKFold per subjek: data satu orang tidak muncul di set latih dan set uji sekaligus</dd>
+        <dt>Model</dt><dd>Random Forest, 10 pohon, kedalaman maksimum 6. Ditulis sebagai kode C++ berukuran 21,62 KB. Lima model klasik dibandingkan lebih dulu, lalu model dipilih pada iterasi tuning kedua</dd>
+      </dl>
+
+      <h2>Hasil</h2>
+      <dl class="data">
+        <dt>CV F1-Score</dt><dd>0,9297</dd>
+        <dt>Recall SOS</dt><dd>95,35%</dd>
+        <dt>Alarm palsu</dt><dd>0,80% pada aktivitas normal, turun menjadi 0,15% dengan 2-window smoothing</dd>
+      </dl>
+      <figure>
+        <img src="../img/best-project-2026.webp" width="1000" height="680" loading="lazy"
+             alt="Plakat Best Project 2026 kategori IoT x Machine Learning untuk HelpBand.">
+        <figcaption>Plakat Best Project 2026, mata kuliah IoT dan Machine Learning, Prodi Mekatronika dan Kecerdasan Buatan.</figcaption>
+      </figure>
+
+      <h2>Tim Pengembang</h2>
+      <figure>
+        <img src="../img/tim-helpband.jpg" loading="lazy" alt="Foto bersama tim pengembang proyek HelpBand.">
+        <figcaption>Tim pengembang proyek HelpBand (mata kuliah IoT dan Machine Learning).</figcaption>
+      </figure>
+
+      <h2>Peran saya</h2>
+      <!-- ISI: tulis bagianmu sendiri, 2 sampai 4 kalimat. Contoh bentuknya: "Saya merekam data gerakan dari ... dan menguji ..." -->
+      <p class="todo">ISI: bagian yang kamu kerjakan di proyek ini, dengan kata-katamu sendiri. Hapus kotak ini setelah diisi.</p>
+
+      <h2>Kode dan dokumen</h2>
+      <!-- ISI: ganti # dengan tautan repositori GitHub atau laporan PDF -->
+      <p class="todo">ISI: tautan repositori GitHub atau laporan proyek.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="bawah">
+  <div class="bungkus"><a href="../index.html#proyek">Kembali ke daftar proyek</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robot Line Follower Pemadam Api | Daffa Jiyadi Santoso</title>
+  <meta name="description" content="Robot Line Follower Pemadam Api berbasis ESP32 dengan kendali PID dan penyetelan parameter via Wi-Fi Web UI.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
+
+<div class="pita kecil">
+  <header class="atas">
+    <div class="bungkus">
+      <a class="nama-kecil" href="../index.html">Daffa Jiyadi Santoso</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="../index.html#proyek" aria-current="page">Proyek</a></li>
+          <li><a href="../index.html#pengalaman">Pengalaman</a></li>
+          <li><a href="../index.html#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="bungkus">
+    <h1>Robot Line Follower Pemadam Api</h1>
+    <p class="pengantar">Robot yang mengikuti garis hitam dengan kendali PID, memadamkan api dengan kipas, lalu putar balik dan parkir di titik awal.</p>
+    <dl class="fakta-baris">
+      <div><dt>Mata kuliah</dt><dd>Robotika</dd></div>
+      <div><dt>Periode</dt><dd>Sep–Des 2026</dd></div>
+      <div><dt>Jenis</dt><dd>Proyek tim</dd></div>
+      <div><dt>Kendali</dt><dd>PID via Wi-Fi</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main id="isi">
+  <div class="bungkus naik">
+    <figure class="foto-besar">
+      <img src="../img/robot-nobg.png"
+           alt="Robot line follower pemadam api dengan papan ESP32, driver motor, sensor garis, sensor api, dan kipas.">
+      <figcaption class="keterangan">Tampak atas rangkaian robot: ESP32, driver motor TB6612FNG, kipas pemadam, dan sensor garis.</figcaption>
+    </figure>
+  </div>
+
+  <article class="artikel">
+    <div class="bungkus">
+      <h2>Ringkasan</h2>
+      <p>Robot dirancang untuk menavigasi lintasan garis hitam secara otonom menggunakan algoritma kendali PID. Saat sensor api mendeteksi sumber api di lintasan, robot berhenti, mengaktifkan kipas pemadam, lalu berputar balik menuju titik awal.</p>
+      <p>Nilai konstanta <code>Kp</code>, <code>Ki</code>, dan <code>Kd</code> dapat disetel langsung melalui halaman web lokal yang dihosting oleh ESP32 melalui jaringan Wi-Fi tanpa perlu mengunggah ulang kode.</p>
+
+      <h2>Komponen Utama</h2>
+      <dl class="data">
+        <div><dt>Mikrokontroler</dt><dd>ESP32</dd></div>
+        <div><dt>Sensor Garis</dt><dd>BFD IR1000</dd></div>
+        <div><dt>Driver Motor</dt><dd>TB6612FNG</dd></div>
+        <div><dt>Deteksi Api</dt><dd>Sensor api inframerah &amp; modul kipas DC</dd></div>
+      </dl>
+
+      <h2>Tim Pengembang</h2>
+      <figure>
+        <img src="../img/tim-robot.jpg" loading="lazy" alt="Foto bersama tim pengembang Robot Line Follower Pemadam Api.">
+        <figcaption>Tim pengembang proyek Robot Line Follower Pemadam Api.</figcaption>
+      </figure>
+    </div>
+  </article>
+</main>
+
+<footer class="bawah">
+  <div class="bungkus">
+    <a href="../index.html#proyek">← Kembali ke daftar proyek</a>
+  </div>
+</footer>
+</body>
+</html>
