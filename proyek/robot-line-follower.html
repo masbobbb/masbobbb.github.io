@@ -46,11 +46,20 @@
 
   <article class="artikel">
     <div class="bungkus">
-      <h2>Ringkasan</h2>
-      <p>Robot dirancang untuk menavigasi lintasan garis hitam secara otonom menggunakan algoritma kendali PID. Saat sensor api mendeteksi sumber api di lintasan, robot berhenti, mengaktifkan kipas pemadam, lalu berputar balik menuju titik awal.</p>
-      <p>Nilai konstanta <code>Kp</code>, <code>Ki</code>, dan <code>Kd</code> dapat disetel langsung melalui halaman web lokal yang dihosting oleh ESP32 melalui jaringan Wi-Fi tanpa perlu mengunggah ulang kode.</p>
+      <h2>Masalah yang dijawab</h2>
+      <p>Pada robot line follower konvensional, penyetelan parameter kendali PID (<code>Kp</code>, <code>Ki</code>, <code>Kd</code>) biasanya mengharuskan pengembang mengubah kode lalu mengunggah ulang ke mikrokontroler setiap kali mencoba nilai baru, sehingga proses kalibrasi memakan waktu.</p>
+      <p>Proyek ini menggabungkan navigasi garis otonom dan misi pemadaman api dalam satu robot berbasis ESP32, sekaligus menyediakan antarmuka web lokal via Wi-Fi agar parameter PID dapat disetel secara langsung di lapangan.</p>
 
-      <h2>Komponen Utama</h2>
+      <h2>Cara kerja</h2>
+      <ol>
+        <li>Sensor garis BFD IR1000 membaca posisi garis hitam terhadap badan robot secara terus-menerus.</li>
+        <li>ESP32 menghitung galat posisi menggunakan algoritma kendali PID dan mengatur kecepatan motor kiri-kanan melalui driver TB6612FNG.</li>
+        <li>Pengguna dapat mengakses halaman web lokal yang dihosting ESP32 melalui Wi-Fi untuk mengubah nilai <code>Kp</code>, <code>Ki</code>, dan <code>Kd</code> secara real-time tanpa mengunggah ulang program.</li>
+        <li>Saat sensor api inframerah mendeteksi sumber api di lintasan, robot berhenti dan mengaktifkan modul kipas DC hingga api padam.</li>
+        <li>Setelah misi pemadaman selesai, robot berputar balik mengikuti lintasan dan parkir kembali di titik awal.</li>
+      </ol>
+
+      <h2>Perangkat keras</h2>
       <dl class="data">
         <div><dt>Mikrokontroler</dt><dd>ESP32</dd></div>
         <div><dt>Sensor Garis</dt><dd>BFD IR1000</dd></div>

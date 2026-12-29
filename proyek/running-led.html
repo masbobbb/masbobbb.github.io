@@ -46,10 +46,19 @@
 
   <article class="artikel">
     <div class="bungkus">
-      <h2>Ringkasan</h2>
-      <p>Proyek ini berfokus pada perancangan perangkat keras dasar: menerjemahkan diagram skematik menjadi rangkaian fisik yang rapi di atas papan perfboard, serta memasangnya pada maket jalur belokan.</p>
+      <h2>Masalah yang dijawab</h2>
+      <p>Tikungan tajam atau jalur dengan visibilitas terbatas membutuhkan penunjuk arah visual yang mudah terlihat agar pengguna jalan dapat mengantisipasi belokan lebih awal.</p>
+      <p>Proyek ini membuat prototipe penunjuk arah belokan berupa <em>running LED</em> pada maket jalur miniatur, sekaligus melatih perancangan rangkaian elektronika dasar dari diagram skematik hingga penyolderan fisik yang rapi di atas perfboard.</p>
 
-      <h2>Komponen Utama</h2>
+      <h2>Cara kerja</h2>
+      <ol>
+        <li>Rangkaian dirancang terlebih dahulu dalam bentuk diagram skematik dengan mempertimbangkan nilai resistor pembatas arus untuk menjaga keamanan LED.</li>
+        <li>Komponen disusun dan disolder di atas papan perfboard agar jalur koneksi rapi, kuat, dan bebas dari hubung singkat.</li>
+        <li>Deretan LED menyala secara berurutan (<em>running</em>) sehingga membentuk efek gerakan visual yang menunjuk ke arah belokan.</li>
+        <li>Modul perfboard dipasang pada sudut belokan maket jalur miniatur untuk menguji keterbacaan arah belokan.</li>
+      </ol>
+
+      <h2>Perangkat keras</h2>
       <dl class="data">
         <div><dt>Papan Rangkaian</dt><dd>Perfboard (papan berlubang)</dd></div>
         <div><dt>Indikator</dt><dd>Deretan LED &amp; resistor pembatas arus</dd></div>

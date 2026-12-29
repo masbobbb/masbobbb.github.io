@@ -46,14 +46,22 @@
 
   <article class="artikel">
     <div class="bungkus">
-      <h2>Ringkasan</h2>
-      <p>Sistem ini memantau suhu dan kelembapan lingkungan sekitar tanaman serta kadar nutrisi terlarut (TDS) pada air hidroponik secara berkala. Data pembacaan sensor ditampilkan langsung pada layar LCD 16x2.</p>
-      <p>Ketika ketinggian air turun melewati batas minimum yang ditentukan, mikrokontroler mengaktifkan modul relay untuk menyalakan pompa air secara otomatis.</p>
+      <h2>Masalah yang dijawab</h2>
+      <p>Budidaya hidroponik membutuhkan pemantauan rutin terhadap suhu, kelembapan, kadar nutrisi (TDS), dan ketinggian air. Jika pengecekan dilakukan manual, keterlambatan mengisi air atau kurangnya nutrisi dapat membuat tanaman layu dan menghambat pertumbuhan.</p>
+      <p>Smart Hydroponic mengotomatisasi pemantauan kondisi lingkungan dan air menggunakan Arduino Nano, menampilkan statusnya secara langsung, serta menggerakkan pompa air otomatis saat volume air turun di bawah batas minimum.</p>
 
-      <h2>Komponen Utama</h2>
+      <h2>Cara kerja</h2>
+      <ol>
+        <li>Sensor DHT22 membaca suhu dan kelembapan udara di sekitar tanaman, sementara sensor TDS mengukur kadar nutrisi terlarut dan sensor ketinggian air memantau level air pada pipa.</li>
+        <li>Arduino Nano mengolah data sensor menggunakan logika <em>rule-based</em> dengan ambang batas (<em>threshold</em>) adaptif.</li>
+        <li>Hasil pembacaan ditampilkan pada layar LCD 16x2, disertai peringatan apabila nilai TDS terdeteksi rendah.</li>
+        <li>Ketika ketinggian air turun melewati batas minimum, Arduino Nano mengaktifkan modul relay untuk menyalakan pompa air secara otomatis.</li>
+      </ol>
+
+      <h2>Perangkat keras</h2>
       <dl class="data">
         <div><dt>Mikrokontroler</dt><dd>Arduino Nano</dd></div>
-        <div><dt>Sensor</dt><dd>DHT22 (suhu &amp; kelembapan), sensor TDS</dd></div>
+        <div><dt>Sensor</dt><dd>DHT22 (suhu &amp; kelembapan), sensor TDS, sensor ketinggian air</dd></div>
         <div><dt>Aktuator</dt><dd>Modul Relay &amp; Pompa Air</dd></div>
         <div><dt>Antarmuka</dt><dd>LCD 16x2</dd></div>
       </dl>
