@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lampu Lalu Lintas 4 Arah (PLC) | Daffa Jiyadi Santoso</title>
+  <meta name="description" content="Program ladder PLC untuk lampu lalu lintas empat arah dengan mode maintenance.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
+
+<div class="pita kecil">
+  <header class="atas">
+    <div class="bungkus">
+      <a class="nama-kecil" href="../index.html">Daffa Jiyadi Santoso</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="../index.html#proyek" aria-current="page">Proyek</a></li>
+          <li><a href="../index.html#pengalaman">Pengalaman</a></li>
+          <li><a href="../index.html#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="bungkus">
+    <h1>Lampu Lalu Lintas 4 Arah</h1>
+    <p class="pengantar">Program ladder PLC yang mengatur empat lampu lalu lintas secara bergiliran, dengan mode maintenance.</p>
+    <dl class="fakta-baris">
+      <div><dt>Mata kuliah</dt><dd>PLC</dd></div>
+      <div><dt>Perangkat lunak</dt><dd>CX-Programmer</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main id="isi">
+  <article class="artikel">
+    <div class="bungkus">
+      <h2>Cara kerja</h2>
+      <ol>
+        <li>Tombol Start menjalankan sistem dengan rangkaian pengunci (latch). Tombol Stop menghentikannya.</li>
+        <li>Setiap siklus diawali lampu kuning berkedip selama 5 detik.</li>
+        <li>Lampu hijau arah 1 sampai 4 menyala bergantian, masing-masing 20 detik, diatur lima timer berantai. Arah yang tidak hijau tetap merah.</li>
+        <li>Mode maintenance menghentikan urutan dan membuat semua lampu kuning berkedip. Tombol Start mengembalikan sistem ke mode normal.</li>
+      </ol>
+
+      <h2>Alamat I/O</h2>
+      <dl class="data">
+        <dt>Input</dt><dd>0.00 Start, 0.01 Stop, 0.02 Maintenance</dd>
+        <dt>Indikator</dt><dd>100.00 sampai 100.02</dd>
+        <dt>Lampu</dt><dd>100.03 sampai 100.14 (merah, kuning, hijau untuk tiap arah)</dd>
+        <dt>Timer</dt><dd>T000 (5 detik), T001 sampai T004 (20 detik)</dd>
+      </dl>
+
+      <h2>Ladder diagram</h2>
+      <figure><a href="../img/plc-ladder-1.webp"><img src="../img/plc-ladder-1.webp" width="1130" height="1528" alt="Diagram ladder bagian 1."></a><figcaption>Ladder diagram bagian 1. Klik untuk memperbesar.</figcaption></figure>
+      <figure><a href="../img/plc-ladder-2.webp"><img src="../img/plc-ladder-2.webp" width="1122" height="687" alt="Diagram ladder bagian 2."></a><figcaption>Ladder diagram bagian 2. Klik untuk memperbesar.</figcaption></figure>
+    </div>
+  </article>
+</main>
+
+<footer class="bawah">
+  <div class="bungkus"><a href="../index.html#proyek">← Kembali ke daftar proyek</a></div>
+</footer>
+</body>
+</html>

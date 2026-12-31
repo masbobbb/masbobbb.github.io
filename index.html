@@ -1,174 +1,219 @@
 <!doctype html>
 <html lang="id">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daffa Jiyadi Santoso | Portofolio Mekatronika</title>
-  <meta name="description" content="Portofolio Daffa Jiyadi Santoso, mahasiswa Mekatronika dan Kecerdasan Buatan UPI Kampus Purwakarta. Proyek IoT, robotika, dan sistem tertanam.">
+  <meta name="description"
+    content="Portofolio Daffa Jiyadi Santoso, mahasiswa Mekatronika dan Kecerdasan Buatan UPI Kampus Purwakarta. Proyek IoT, robotika, dan sistem tertanam.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
+
 <body>
-<!--
+  <!--
   CARA MEMBACA FILE INI
   <head>  : informasi untuk browser (judul tab, deskripsi untuk mesin pencari, file CSS).
   <body>  : isi yang tampil. Tiap bagian dibungkus <section>, dengan <h2> sebagai judulnya.
   Class (mis. "bungkus", "pita") hanya nama untuk dipasangkan dengan gaya di css/style.css.
 -->
-<a class="lompat" href="#isi">Langsung ke isi</a>
+  <a class="lompat" href="#isi">Langsung ke isi</a>
 
-<div class="pita">
-  <header class="atas">
+  <div class="pita">
+    <header class="atas">
+      <div class="bungkus">
+        <a class="nama-kecil" href="index.html">Daffa Jiyadi Santoso</a>
+        <nav aria-label="Menu utama">
+          <ul>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
     <div class="bungkus">
-      <a class="nama-kecil" href="index.html">Daffa Jiyadi Santoso</a>
-      <nav aria-label="Menu utama">
-        <ul>
-          <li><a href="#proyek">Proyek</a></li>
-          <li><a href="#pengalaman">Pengalaman</a></li>
-          <li><a href="#kontak">Kontak</a></li>
-        </ul>
-      </nav>
+      <h1>Daffa Jiyadi Santoso</h1>
+      <p class="pengantar">Mahasiswa semester 5 Mekatronika dan Kecerdasan Buatan di UPI Kampus Purwakarta. Saya mencari
+        magang semester 6 di bidang PLC atau IoT. Di sini ada proyek PLC, IoT, dan robotika yang saya kerjakan, sendiri
+        maupun bersama tim.</p>
     </div>
-  </header>
-  <div class="bungkus">
-    <h1>Daffa Jiyadi Santoso</h1>
-    <p class="pengantar">Mahasiswa semester 5 Mekatronika dan Kecerdasan Buatan di UPI Kampus Purwakarta. Saya mencari magang semester 6 di bidang PLC atau IoT. Di sini ada proyek yang saya kerjakan bersama tim: perangkat kerasnya, kodenya, dan hasil ujinya.</p>
   </div>
-</div>
 
-<main id="isi">
+  <main id="isi">
 
-  <section class="bagian" id="proyek">
-    <div class="bungkus">
-      <div class="proyek-kepala">
-        <h2>Proyek Pilihan</h2>
-        <p class="proyek-sub">Klik pada proyek untuk melihat dokumentasi, arsitektur, dan detail pendukungnya.</p>
-      </div>
+    <section class="bagian" id="proyek">
+      <div class="bungkus">
+        <div class="proyek-kepala">
+          <h2>Proyek Pilihan</h2>
+          <p class="proyek-sub">Klik pada proyek untuk melihat dokumentasi, arsitektur, dan detail pendukungnya.</p>
+        </div>
 
-      <div class="proyek-grid">
-        <a class="proyek-kartu proyek-utama" href="proyek/helpband.html">
-          <div class="gambar"><img src="img/helpband-poster.webp" width="2000" height="1414" loading="lazy" alt="Poster HelpBand: latar belakang, tujuan, tahapan pengembangan, fitur utama, hasil pengujian F1-Score 0,9297, dan foto gelang di pergelangan tangan."></div>
-          <div class="kartu-isi">
-            <span class="badge-unggulan">Best Project 2026</span>
-            <div class="tag-grup">
-              <span class="tag">ESP32-S3</span>
-              <span class="tag">Random Forest</span>
-              <span class="tag">Firebase</span>
+        <div class="proyek-grid">
+          <a class="proyek-kartu proyek-utama" href="proyek/helpband.html">
+            <div class="gambar"><img src="img/helpband-produk.png" loading="lazy"
+                alt="Perangkat gelang HelpBand dengan port USB-C dan sakelar daya."></div>
+            <div class="kartu-isi">
+              <span class="badge-unggulan">Best Project 2026</span>
+              <div class="tag-grup">
+                <span class="tag">ESP32-S3</span>
+                <span class="tag">Random Forest</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <h3>HelpBand: gelang SOS berbasis gestur</h3>
+              <p>Gelang tanpa layar yang mengenali gestur permintaan bantuan langsung di mikrokontroler, lalu mengirim
+                peringatan ke dashboard pendamping.</p>
             </div>
-            <h3>HelpBand: gelang SOS berbasis gestur</h3>
-            <p>Gelang tanpa layar yang mengenali gestur permintaan bantuan langsung di mikrokontroler, lalu mengirim peringatan ke dashboard pendamping.</p>
-          </div>
-        </a>
+          </a>
 
-        <a class="proyek-kartu" href="proyek/robot-line-follower.html">
-          <div class="gambar"><img src="img/robot-nobg.png" loading="lazy" alt="Robot line follower pemadam api dengan papan ESP32, driver motor, sensor garis, sensor api, dan kipas."></div>
-          <div class="kartu-isi">
-            <div class="tag-grup">
-              <span class="tag">ESP32</span>
-              <span class="tag">PID Control</span>
-              <span class="tag">Wi-Fi Web UI</span>
+          <a class="proyek-kartu" href="proyek/plc-lampu-lalu-lintas.html">
+            <div class="gambar"><img src="img/plc-ladder-1.webp" loading="lazy"
+                alt="Diagram ladder lampu lalu lintas empat arah."></div>
+            <div class="kartu-isi">
+              <div class="tag-grup">
+                <span class="tag">PLC</span>
+                <span class="tag">Ladder Diagram</span>
+                <span class="tag">CX-Programmer</span>
+              </div>
+              <h3>Lampu lalu lintas 4 arah</h3>
+              <p>Program ladder dengan urutan berbasis timer, kontrol start dan stop, serta mode maintenance.</p>
             </div>
-            <h3>Robot Line Follower Pemadam Api</h3>
-            <p>Robot yang mengikuti garis hitam dengan kendali PID, memadamkan api dengan kipas, lalu putar balik dan parkir di titik awal.</p>
-          </div>
-        </a>
+          </a>
 
-        <a class="proyek-kartu" href="proyek/smart-hydroponic.html">
-          <div class="gambar"><img src="img/hidroponik-nobg.png" loading="lazy" alt="Alat hidroponik dari pipa PVC dengan dua tanaman bawang daun dan kotak kontrol berlayar LCD."></div>
-          <div class="kartu-isi">
-            <div class="tag-grup">
-              <span class="tag">Arduino Nano</span>
-              <span class="tag">DHT22 &amp; TDS</span>
-              <span class="tag">Relay</span>
+          <a class="proyek-kartu" href="proyek/robot-line-follower.html">
+            <div class="gambar"><img src="img/robot-nobg.webp" loading="lazy"
+                alt="Robot line follower pemadam api dengan papan ESP32, driver motor, sensor garis, sensor api, dan kipas.">
             </div>
-            <h3>Smart Hydroponic</h3>
-            <p>Sistem hidroponik otomatis: sensor membaca kondisi tanaman dan air, dan pompa menyala lewat relay saat air di bawah batas minimum.</p>
-          </div>
-        </a>
-
-        <a class="proyek-kartu" href="proyek/running-led.html">
-          <div class="gambar"><img src="img/running-led-nobg.png" loading="lazy" alt="Prototipe jalur miniatur berbelok dari kardus, dengan deretan LED pada papan perf di sudut belokan."></div>
-          <div class="kartu-isi">
-            <div class="tag-grup">
-              <span class="tag">Elektronika</span>
-              <span class="tag">Skematik</span>
-              <span class="tag">Perfboard</span>
+            <div class="kartu-isi">
+              <div class="tag-grup">
+                <span class="tag">ESP32</span>
+                <span class="tag">PID Control</span>
+                <span class="tag">OpenCV &amp; MQTT</span>
+              </div>
+              <h3>Robot Line Follower Pemadam Api</h3>
+              <p>Robot yang mengikuti garis hitam dengan kendali PID, mendeteksi api lewat kamera, memadamkannya dengan
+                kipas, lalu putar balik dan parkir di titik awal.</p>
             </div>
-            <h3>Running LED penunjuk arah jalan</h3>
-            <p>Prototipe penunjuk arah belokan pada jalur miniatur, dari diagram skematik sampai penyolderan rangkaian running LED.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
+          </a>
 
-  <section class="sorot bagian">
-    <div class="bungkus sorotan">
-      <img src="img/best-project-2026.webp" width="1000" height="680" loading="lazy"
-           alt="Plakat Best Project 2026 kategori IoT x Machine Learning untuk HelpBand, dengan gelang HelpBand di atas bingkainya.">
-      <div>
-        <h2>HelpBand meraih Best Project 2026</h2>
-        <p>Penghargaan untuk mata kuliah IoT dan Machine Learning di Prodi Mekatronika dan Kecerdasan Buatan.</p>
-        <ul class="fakta">
-          <li><b>Hasil model</b> CV F1-Score 0,9297</li>
-          <li><b>Data</b> 11 subjek, 312 rekaman</li>
-          <li><b>Perangkat</b> ESP32-S3, tanpa layar</li>
-        </ul>
-        <a href="proyek/helpband.html">Baca cara kerjanya</a>
-      </div>
-    </div>
-  </section>
+          <a class="proyek-kartu" href="proyek/smart-hydroponic.html">
+            <div class="gambar"><img src="img/hidroponik-nobg.webp" loading="lazy"
+                alt="Alat hidroponik dari pipa PVC dengan dua tanaman bawang daun dan kotak kontrol berlayar LCD.">
+            </div>
+            <div class="kartu-isi">
+              <div class="tag-grup">
+                <span class="tag">Arduino Nano</span>
+                <span class="tag">DHT22 &amp; TDS</span>
+                <span class="tag">Relay</span>
+              </div>
+              <h3>Smart Hydroponic</h3>
+              <p>Sistem hidroponik otomatis: sensor membaca kondisi tanaman dan air, dan pompa menyala lewat relay saat
+                air di bawah batas minimum.</p>
+            </div>
+          </a>
 
-  <section class="bagian" id="pengalaman">
-    <div class="bungkus">
-      <h2>Pengalaman</h2>
-      <div class="baris">
-        <span class="tgl">Okt 2022 – Mar 2023</span>
-        <div>
-          <h3>Praktik Kerja Lapangan, PT Tera Data Indonusa Tbk (Axioo)</h3>
-          <p>Tiga bulan di divisi Produksi (unpacking, membantu perakitan dan QC laptop), tiga bulan di divisi Repair (troubleshooting dan reparasi unit yang tidak lolos QC).</p>
+          <a class="proyek-kartu" href="proyek/running-led.html">
+            <div class="gambar"><img src="img/running-led-nobg.webp" loading="lazy"
+                alt="Prototipe jalur miniatur berbelok dari kardus, dengan deretan LED pada papan perf di sudut belokan.">
+            </div>
+            <div class="kartu-isi">
+              <div class="tag-grup">
+                <span class="tag">Elektronika</span>
+                <span class="tag">Skematik</span>
+                <span class="tag">Perfboard</span>
+              </div>
+              <h3>Running LED penunjuk arah jalan</h3>
+              <p>Prototipe penunjuk arah belokan pada jalur miniatur, dari diagram skematik sampai penyolderan rangkaian
+                running LED.</p>
+            </div>
+          </a>
         </div>
       </div>
-      <div class="baris">
-        <span class="tgl">Des 2024 – Des 2025</span>
-        <div>
-          <h3>Staf Departemen Sosial Politik, HIMATRONIKA-AI UPI</h3>
-          <p>Menjalankan fungsi departemen dalam hubungan eksternal dan kajian isu sosial-politik, serta memimpin pelaksanaan SAHABAT (Sapa Hima Bangun Tali Persahabatan), studi banding antarhimpunan yang terlaksana dua kali.</p>
-        </div>
-      </div>
-      <div class="baris">
-        <span class="tgl">Jan 2026 – Des 2026</span>
-        <div>
-          <h3>Staf Departemen Sosial Politik, HIMATRONIKA-AI UPI</h3>
-          <p>Mendampingi ketua departemen dalam urusan kesekretariatan dan keuangan, mengelola relasi eksternal serta kajian isu, dan mengarahkan staf lain bila diperlukan.</p>
-        </div>
-      </div>
-      <div class="baris">
-        <span class="tgl">Okt 2025</span>
-        <div>
-          <h3>Wakil Koordinator Divisi Ranger, METASTRO 2025</h3>
-          <p>Divisi komisi disiplin dalam kegiatan kaderisasi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="penutup bagian" id="kontak">
-    <div class="bungkus">
-      <h2>Kontak</h2>
-      <p>Saya mencari magang semester 6 di bidang PLC atau IoT. Email paling cepat.</p>
-      <a class="email-besar" href="mailto:daffasantoso656@gmail.com">daffasantoso656@gmail.com</a>
-      <p class="kontak">
-        <a href="https://www.linkedin.com/in/daffa-jiyadi-santoso-52a4a4329">LinkedIn</a>
-        <a href="https://github.com/masbobbb">GitHub</a>
-      </p>
-      <a class="tombol" href="cv/CV_Daffa_Jiyadi_Santoso.pdf">Unduh CV (PDF)</a>
-    </div>
-  </section>
-</main>
+    <section class="sorot bagian">
+      <div class="bungkus sorotan">
+        <img src="img/best-project-2026.webp" width="1000" height="680" loading="lazy"
+          alt="Plakat Best Project 2026 kategori IoT x Machine Learning untuk HelpBand, dengan gelang HelpBand di atas bingkainya.">
+        <div>
+          <h2>HelpBand meraih Best Project 2026</h2>
+          <p>Penghargaan untuk mata kuliah IoT dan Machine Learning di Prodi Mekatronika dan Kecerdasan Buatan.</p>
+          <ul class="fakta">
+            <li><b>Hasil model</b> CV F1-Score 0,9297</li>
+            <li><b>Data</b> 11 subjek, 312 rekaman</li>
+            <li><b>Perangkat</b> ESP32-S3, tanpa layar</li>
+          </ul>
+          <a href="proyek/helpband.html">Baca cara kerjanya</a>
+        </div>
+      </div>
+    </section>
 
-<footer class="bawah">
-  <div class="bungkus">Daffa Jiyadi Santoso, Purwakarta. Foto dan data proyek berasal dari laporan dan dokumentasi tim.</div>
-</footer>
+    <section class="bagian" id="pengalaman">
+      <div class="bungkus">
+        <h2>Pengalaman</h2>
+        <div class="baris">
+          <span class="tgl">Des 2024 – Des 2026</span>
+          <div>
+            <h3>Staf Departemen Sosial Politik, HIMATRONIKA-AI UPI</h3>
+            <p>Mengelola hubungan eksternal dan kajian isu, memimpin SAHABAT (studi banding antarhimpunan, terlaksana
+              dua kali), lalu mendampingi ketua departemen dalam kesekretariatan dan keuangan.</p>
+          </div>
+        </div>
+        <div class="baris">
+          <span class="tgl">Okt 2025</span>
+          <div>
+            <h3>Wakil Koordinator Divisi Ranger, METASTRO 2025</h3>
+            <p>Divisi komisi disiplin dalam kegiatan kaderisasi.</p>
+          </div>
+        </div>
+        <div class="baris">
+          <span class="tgl">Okt 2022 – Mar 2023</span>
+          <div>
+            <h3>Praktik Kerja Lapangan, PT Tera Data Indonusa Tbk (Axioo)</h3>
+            <p>Tiga bulan di divisi Produksi (unpacking, membantu perakitan dan QC laptop), tiga bulan di divisi Repair
+              (troubleshooting dan reparasi unit yang tidak lolos QC).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bagian" id="keterampilan">
+      <div class="bungkus">
+        <h2>Keterampilan dan Sertifikat</h2>
+        <dl class="data">
+          <dt>PLC</dt>
+          <dd>Ladder diagram, CX-Programmer, FluidSIM</dd>
+          <dt>Tertanam dan IoT</dt>
+          <dd>ESP32, Arduino, C/C++, sensor dan aktuator, kendali PID, Firebase</dd>
+          <dt>Perangkat keras</dt>
+          <dd>Penyolderan, troubleshooting</dd>
+          <dt>Jaringan</dt>
+          <dd>MikroTik, dasar jaringan komputer</dd>
+          <dt>Sertifikat</dt>
+          <dd>MikroTik Certified Network Associate (MTCNA), 2024<br>IT Specialist Networking, Certiport, 2023</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="penutup bagian" id="kontak">
+      <div class="bungkus">
+        <h2>Kontak</h2>
+        <p>Saya mencari magang semester 6 di bidang PLC atau IoT. Email paling cepat.</p>
+        <a class="email-besar" href="mailto:daffasantoso656@gmail.com">daffasantoso656@gmail.com</a>
+        <p class="kontak">
+          <a href="https://www.linkedin.com/in/daffa-jiyadi-santoso-52a4a4329">LinkedIn</a>
+          <a href="https://github.com/masbobbb">GitHub</a>
+        </p>
+        <a class="tombol" href="cv/CV_Daffa_Jiyadi_Santoso.pdf">Unduh CV (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bawah">
+    <div class="bungkus">Daffa Jiyadi Santoso, Purwakarta. Foto dan data proyek berasal dari laporan dan dokumentasi
+      tim.</div>
+  </footer>
 </body>
+
 </html>
