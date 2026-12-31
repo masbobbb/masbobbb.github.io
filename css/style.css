@@ -102,7 +102,7 @@ nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--aksen-muda)
 .proyek-kartu:hover { transform: translateY(-4px); border-color: var(--aksen-muda); box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(140, 179, 29, 0.15); color: inherit; }
 
 /* Kartu HelpBand: tampil sedikit berbeda sebagai proyek unggulan dengan poster utuh */
-.proyek-kartu.proyek-utama { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center;
+.proyek-kartu.proyek-utama { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr); align-items: center;
                              border-color: rgba(140, 179, 29, 0.35); background: linear-gradient(135deg, var(--permukaan) 55%, var(--abu) 100%); }
 .proyek-kartu.proyek-utama .gambar { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--garis); padding: 1rem; }
 .proyek-kartu.proyek-utama .gambar img { width: 100%; height: auto; max-height: 18rem; object-fit: contain; }
