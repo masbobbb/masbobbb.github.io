@@ -126,12 +126,12 @@ nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--aksen-muda)
 .kartu-isi p { font-size: 0.9375rem; line-height: 1.55; margin: 0; color: var(--lembut); }
 
 /* Sorotan penghargaan: blok sage lembut selebar layar */
-.sorot { background: var(--sage-lembut); border-block: 1px solid var(--garis); }
+.sorot { background: linear-gradient(180deg, var(--sage-lembut) 0%, var(--putih) 100%); border-block: 1px solid var(--garis); }
 .sorotan { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
-.sorotan img { border: 1px solid var(--garis); border-radius: 6px; box-shadow: 0 10px 30px rgba(28, 30, 28, 0.07); }
+.sorotan img { border: 1px solid var(--garis); border-radius: 10px; box-shadow: 0 14px 36px rgba(28, 30, 28, 0.08); }
 .fakta { list-style: none; padding: 0; margin: 1.25rem 0; }
-.fakta li { display: flex; gap: 1rem; padding-block: 0.45rem; border-bottom: 1px solid var(--garis); }
-.fakta b { font: 800 1.0625rem var(--judul); min-width: 7.5rem; }
+.fakta li { display: flex; gap: 1rem; padding-block: 0.55rem; border-bottom: 1px solid var(--garis); }
+.fakta b { font: 800 1.0625rem var(--judul); min-width: 7.5rem; color: var(--sage-gelap); }
 
 /* Pengalaman */
 .baris { display: grid; grid-template-columns: 11rem 1fr; gap: 0.25rem 1.5rem; padding: 1.15rem 1rem; margin-inline: -1rem; border-top: 1px solid var(--garis); border-radius: 8px; transition: background 0.2s ease; }
