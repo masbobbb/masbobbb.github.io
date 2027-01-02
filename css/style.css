@@ -205,8 +205,14 @@ dl.data > div { display: contents; }
 .modal-proyek { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(1rem, 3vw, 2.5rem); }
 .modal-backdrop { position: fixed; inset: 0; background: rgba(24, 26, 24, 0.58); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .modal-kartu { position: relative; z-index: 1; width: min(100%, 62rem); max-height: 88vh; overflow-y: auto;
-               background: var(--putih); color: var(--tinta); border: 1px solid var(--garis); border-radius: 16px;
-               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28); padding: clamp(1.5rem, 3vw, 2.25rem); }
+               background: rgba(249, 248, 246, 0.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+               color: var(--tinta); border: 1px solid rgba(214, 210, 201, 0.85); border-radius: 16px;
+               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28); padding: clamp(1.5rem, 3vw, 2.25rem);
+               scrollbar-width: thin; scrollbar-color: var(--sage) transparent; }
+.modal-kartu::-webkit-scrollbar { width: 8px; }
+.modal-kartu::-webkit-scrollbar-track { background: transparent; margin-block: 10px; }
+.modal-kartu::-webkit-scrollbar-thumb { background: rgba(124, 144, 120, 0.55); border-radius: 999px; border: 2px solid transparent; background-clip: content-box; }
+.modal-kartu::-webkit-scrollbar-thumb:hover { background: var(--sage-gelap); border: 2px solid transparent; background-clip: content-box; }
 .modal-tutup { position: sticky; top: 0; float: right; width: 2.25rem; height: 2.25rem; border-radius: 50%;
                border: 1px solid var(--garis); background: var(--permukaan); color: var(--tinta);
                font: 600 1.25rem/1 var(--judul); cursor: pointer; display: grid; place-items: center;
