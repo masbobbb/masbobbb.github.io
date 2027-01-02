@@ -203,11 +203,10 @@ dl.data > div { display: contents; }
 /* Modal Pop-up Proyek (nuansa kaca blur) */
 .modal-proyek[hidden] { display: none; }
 .modal-proyek { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(1rem, 3vw, 2.5rem); }
-.modal-backdrop { position: fixed; inset: 0; background: rgba(24, 26, 24, 0.58); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(24, 26, 24, 0.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .modal-kartu { position: relative; z-index: 1; width: min(100%, 62rem); max-height: 88vh; overflow-y: auto;
-               background: rgba(249, 248, 246, 0.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-               color: var(--tinta); border: 1px solid rgba(214, 210, 201, 0.85); border-radius: 16px;
-               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28); padding: clamp(1.5rem, 3vw, 2.25rem);
+               background: var(--putih); color: var(--tinta); border: 1px solid var(--garis); border-radius: 16px;
+               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22); padding: clamp(1.5rem, 3vw, 2.25rem);
                scrollbar-width: thin; scrollbar-color: var(--sage) transparent; }
 .modal-kartu::-webkit-scrollbar { width: 8px; }
 .modal-kartu::-webkit-scrollbar-track { background: transparent; margin-block: 10px; }
