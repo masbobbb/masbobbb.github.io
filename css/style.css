@@ -205,7 +205,7 @@ dl.data > div { display: contents; }
 .modal-proyek { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(1rem, 3vw, 2.5rem); }
 .modal-backdrop { position: fixed; inset: 0; background: rgba(24, 26, 24, 0.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .modal-kartu { position: relative; z-index: 1; width: min(100%, 62rem); max-height: 88vh; overflow-y: auto;
-               background: rgba(249, 248, 246, 0.78); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+               background: rgba(249, 248, 246, 0.45); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
                color: var(--tinta); border: 1px solid rgba(214, 210, 201, 0.75); border-radius: 16px;
                box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22); padding: clamp(1.5rem, 3vw, 2.25rem);
                scrollbar-width: thin; scrollbar-color: var(--sage) transparent; }
