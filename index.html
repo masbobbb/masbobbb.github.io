@@ -214,6 +214,82 @@
     <div class="bungkus">Daffa Jiyadi Santoso, Purwakarta. Foto dan data proyek berasal dari laporan dan dokumentasi
       tim.</div>
   </footer>
+
+  <div class="modal-proyek" id="modal-proyek" role="dialog" aria-modal="true" aria-labelledby="modal-judul" hidden>
+    <div class="modal-backdrop" data-tutup></div>
+    <div class="modal-kartu">
+      <button class="modal-tutup" type="button" aria-label="Tutup" data-tutup>&times;</button>
+      <div class="modal-isi" id="modal-isi"></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const modal = document.getElementById('modal-proyek');
+      const isi = document.getElementById('modal-isi');
+      if (!modal || !isi) return;
+
+      const tutup = () => {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        isi.innerHTML = '';
+      };
+
+      modal.addEventListener('click', (e) => {
+        if (e.target.hasAttribute('data-tutup')) tutup();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.hidden) tutup();
+      });
+
+      document.querySelectorAll('a.proyek-kartu, .sorotan a[href^="proyek/"]').forEach((link) => {
+        link.addEventListener('click', async (e) => {
+          const url = link.getAttribute('href');
+          if (!url) return;
+          e.preventDefault();
+          try {
+            const res = await fetch(url);
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const html = await res.text();
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const kepala = doc.querySelector('.pita.kecil > .bungkus');
+            const artikel = doc.querySelector('main .artikel > .bungkus');
+            if (!kepala || !artikel) throw new Error('Konten tidak ditemukan');
+
+            const judul = kepala.querySelector('h1');
+            if (judul) judul.id = 'modal-judul';
+
+            isi.innerHTML = '';
+            const headerWrap = document.createElement('div');
+            headerWrap.className = 'modal-kepala';
+            headerWrap.innerHTML = kepala.innerHTML;
+
+            const bodyWrap = document.createElement('div');
+            bodyWrap.className = 'modal-badan';
+            bodyWrap.innerHTML = artikel.innerHTML;
+
+            // Perbaiki path relatif "../" menjadi "./" karena ditampilkan di index.html
+            bodyWrap.querySelectorAll('img, source, video, a').forEach((el) => {
+              ['src', 'href', 'poster'].forEach((attr) => {
+                const val = el.getAttribute(attr);
+                if (val && val.startsWith('../')) {
+                  el.setAttribute(attr, val.slice(3));
+                }
+              });
+            });
+
+            isi.appendChild(headerWrap);
+            isi.appendChild(bodyWrap);
+            modal.hidden = false;
+            document.body.style.overflow = 'hidden';
+          } catch {
+            window.location.href = url;
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>
