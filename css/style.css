@@ -205,33 +205,35 @@ dl.data > div { display: contents; }
 .modal-proyek { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(1rem, 3vw, 2.5rem); }
 .modal-backdrop { position: fixed; inset: 0; background: rgba(24, 26, 24, 0.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .modal-kartu { position: relative; z-index: 1; width: min(100%, 62rem); max-height: 88vh; overflow-y: auto;
-               background: rgba(249, 248, 246, 0.45); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-               color: var(--tinta); border: 1px solid rgba(214, 210, 201, 0.75); border-radius: 16px;
-               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22); padding: clamp(1.5rem, 3vw, 2.25rem);
+               background: rgba(20, 22, 20, 0.74); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+               color: var(--putih); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px;
+               box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); padding: clamp(1.5rem, 3vw, 2.25rem);
                scrollbar-width: thin; scrollbar-color: var(--sage) transparent; }
 .modal-kartu::-webkit-scrollbar { width: 8px; }
 .modal-kartu::-webkit-scrollbar-track { background: transparent; margin-block: 10px; }
 .modal-kartu::-webkit-scrollbar-thumb { background: rgba(124, 144, 120, 0.55); border-radius: 999px; border: 2px solid transparent; background-clip: content-box; }
 .modal-kartu::-webkit-scrollbar-thumb:hover { background: var(--sage-gelap); border: 2px solid transparent; background-clip: content-box; }
 .modal-tutup { position: sticky; top: 0; float: right; width: 2.25rem; height: 2.25rem; border-radius: 50%;
-               border: 1px solid var(--garis); background: var(--permukaan); color: var(--tinta);
+               border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.08); color: var(--putih);
                font: 600 1.25rem/1 var(--judul); cursor: pointer; display: grid; place-items: center;
                transition: background 0.2s ease, border-color 0.2s ease; }
-.modal-tutup:hover { background: var(--sage-lembut); border-color: var(--sage); color: var(--sage-gelap); }
+.modal-tutup:hover { background: rgba(124, 144, 120, 0.3); border-color: var(--sage); color: #fff; }
 
-.modal-kepala { padding-bottom: 1.25rem; border-bottom: 1px solid var(--garis); margin-bottom: 1.25rem; }
-.modal-kepala h1 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 0.4rem; }
-.modal-kepala .pengantar { font-size: 0.9375rem; color: var(--lembut); margin: 0; max-width: 44rem; }
+.modal-kepala { padding-bottom: 1.25rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); margin-bottom: 1.25rem; }
+.modal-kepala h1 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 0.4rem; color: #fff; }
+.modal-kepala .pengantar { font-size: 0.9375rem; color: #c4c9c2; margin: 0; max-width: 44rem; }
 .modal-kepala .fakta-baris { margin-top: 1rem; gap: 0.5rem 1.75rem; }
-.modal-kepala .fakta-baris dt { font-size: 0.78rem; }
-.modal-kepala .fakta-baris dd { font-size: 0.95rem; }
+.modal-kepala .fakta-baris dt { font-size: 0.78rem; color: #9ea59c; }
+.modal-kepala .fakta-baris dd { font-size: 0.95rem; color: #fff; }
 
-.modal-badan { font-size: 0.9rem; line-height: 1.55; }
-.modal-badan h2 { font-size: 1.15rem; margin: 1.5rem 0 0.6rem; color: var(--sage-gelap); letter-spacing: 0; }
+.modal-badan { font-size: 0.9rem; line-height: 1.55; color: #e2e5e0; }
+.modal-badan h2 { font-size: 1.15rem; margin: 1.5rem 0 0.6rem; color: #9bb396; letter-spacing: 0; }
 .modal-badan h2:first-child { margin-top: 0; }
 .modal-badan p, .modal-badan li { font-size: 0.9rem; max-width: none; }
 .modal-badan ol { padding-left: 1.25rem; margin: 0 0 1rem; }
 .modal-badan .data { font-size: 0.875rem; }
+.modal-badan .data dt { color: #9ea59c; border-bottom-color: rgba(255, 255, 255, 0.1); }
+.modal-badan .data dd { color: #e2e5e0; border-bottom-color: rgba(255, 255, 255, 0.1); }
 .modal-badan img, .modal-badan video { max-height: 18rem; width: auto; max-width: 100%; border-radius: 8px; }
 .artikel img[src*="tim-"] { max-height: 26rem; width: auto; margin-inline: auto; }
 @media (min-width: 64rem) { .proyek-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } .proyek-utama { grid-column: 1 / -1; } .proyek-kartu:not(.proyek-utama) .gambar { padding: 0.6rem; } .proyek-kartu:not(.proyek-utama) .gambar img { height: 10rem; width: 100%; object-fit: contain; } .proyek-kartu:not(.proyek-utama) .kartu-isi { padding: 1rem 1.05rem 1.15rem; } .proyek-kartu:not(.proyek-utama) .kartu-isi h3 { font-size: 1.05rem; } }
